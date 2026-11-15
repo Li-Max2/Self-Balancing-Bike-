@@ -107,7 +107,7 @@ USART PRINT DEBUGGING
 Status LED
 - PC13 -> LED
 
-First ever balance!
-https://github.com/user-attachments/assets/1babaf89-0a4d-4dfa-8808-23e55a363219
 ## First video of bike actually balancing!
+
+https://github.com/user-attachments/assets/1babaf89-0a4d-4dfa-8808-23e55a363219
 
