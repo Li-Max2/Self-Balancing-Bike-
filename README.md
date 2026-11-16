@@ -37,7 +37,7 @@ https://github.com/user-attachments/assets/564dc976-a3f2-43d4-baaa-4a28df0c77de
 - **Steering:** MG995 servo-actuated front fork
 - **Assembly:** M2, M2.5, M3, and M4 nuts/bolts
 
-Very similar to RemRC's - shoutout to him for the mechanical build! I just have a different electrical system (different IMU, motor controller, driver, control system, etc.), motor, motor mount, and flywheel. BUT everything else is pretty similar to his build mechanically. I am also using SimpleFOC to run my bldc motor instead of using a Nidec
+Very similar to RemRC's - shoutout to him for the mechanical build! I simply just have a different electrical system (different IMU, motor controller, driver, control system, etc.), as well as a different motor, motor mount, and flywheel. I am also using SimpleFOC to run my bldc motor instead of using a Nidec
 
 Also thank you to the Watertown Hatch Makerspace for the free parts used in this project
 
