@@ -345,13 +345,12 @@ void loop()
         last_angle_print_time = HAL_GetTick();
         /*
         printf("AX:%.2f AY:%.2f AZ:%.2f | GX:%.2f GY:%.2f GZ:%.2f\r\n",
-    g_imu.accel_x,
-    g_imu.accel_y,
-    g_imu.accel_z,
-    g_imu.gyro_x,
-    g_imu.gyro_y,
-    g_imu.gyro_z);
-
+        g_imu.accel_x,
+        g_imu.accel_y,
+        g_imu.accel_z,
+        g_imu.gyro_x,
+        g_imu.gyro_y,
+        g_imu.gyro_z)
     */
         //printf("Ang:%5.2f Gy:%6.2f Vel:%7.2f U:%5.2f Uq:%5.2f\r\n", angle_deg,gyro_deg, motor.shaft_velocity, u, motor.voltage.q);
     }
@@ -371,8 +370,6 @@ void loop()
         nunchuck_z_val = (Nunchuck_Data[2] >> 1) & 0x01; //1 pressed, 0 not pressed
         
         /*
-        
-        
         printf("Nunchuck X Value: %u\r\n", Nunchuck_Data[0]);
         printf("Nunchuck Y Value: %u\r\n", Nunchuck_Data[1]);
         printf("C Val: %u\r\n", nunchuck_c_val);
