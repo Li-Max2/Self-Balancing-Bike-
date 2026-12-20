@@ -37,16 +37,13 @@ https://github.com/user-attachments/assets/564dc976-a3f2-43d4-baaa-4a28df0c77de
 - **Steering:** MG995 servo-actuated front fork
 - **Assembly:** M2, M2.5, M3, and M4 nuts/bolts
 
-Very similar to RemRC's - shoutout to him for the mechanical build! I simply just have a different electrical system (different IMU, motor controller, driver, control system, etc.), as well as a different motor, motor mount, and flywheel. I am also using SimpleFOC to run my bldc motor instead of using a Nidec
+Very similar to RemRC's! I also have a different electrical system (different IMU, motor controller, driver, control system, etc.), as well as a different motor, motor mount, and flywheel. I am also using SimpleFOC to run my bldc motor instead of using a Nidec
 
 Also thank you to the Watertown Hatch Makerspace for the free parts used in this project
 
 <img width="663" height="468" alt="image" src="https://github.com/user-attachments/assets/5b239078-1093-499a-bc1b-c7a09a87676a" />
 
 [Project Drive Folder](https://drive.google.com/drive/folders/1dX5lAlIIB4DTDAcDznrTppuNJ5s5Nt8N?usp=sharing)
-
-## Current State of the bike
-Bike can balance without movement, but can't consistently balance while driving for >10 seconds
 
 ## How the control loop works
 
