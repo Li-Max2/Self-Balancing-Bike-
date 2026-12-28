@@ -17,16 +17,6 @@ Self balancing bike that uses a flywheel to auto balance. Project drive folder d
 - **Power Supply:** 3S 11.1V LiPo battery
 
 
-## Updated balance video - got it to balance with the back motor and battery attatched!
-
-(sorry for the bad video quality my phone camera is terrible)
-
-https://github.com/user-attachments/assets/883d2daf-59d8-4193-acc7-02b97293eb2b
-
-## Quick explanation of how the bike works
-https://github.com/user-attachments/assets/564dc976-a3f2-43d4-baaa-4a28df0c77de
-
-
 ## Mechanical Build
 - **Chassis:** Custom 3D-printed PLA frame (~35 cm long)
 - **Reaction Wheel:** 3D-printed PLA flywheel (120 mm diameter)
@@ -37,11 +27,18 @@ https://github.com/user-attachments/assets/564dc976-a3f2-43d4-baaa-4a28df0c77de
 - **Steering:** MG995 servo-actuated front fork
 - **Assembly:** M2, M2.5, M3, and M4 nuts/bolts
 
-Very similar to RemRC's! I also have a different electrical system (different IMU, motor controller, driver, control system, etc.), as well as a different motor, motor mount, and flywheel. I am also using SimpleFOC to run my bldc motor instead of using a Nidec
+Very similar to RemRC's! I also have a different electrical system (different IMU, motor controller, driver, control system, etc.), as well as a different motor, motor mount, and flywheel. I am also using SimpleFOC to run my bldc motor instead of using a Nidec motor
 
 Also thank you to the Watertown Hatch Makerspace for the free parts used in this project
 
 <img width="663" height="468" alt="image" src="https://github.com/user-attachments/assets/5b239078-1093-499a-bc1b-c7a09a87676a" />
+
+
+## Updated balance video - got it to balance with the back motor and battery attatched!
+https://github.com/user-attachments/assets/883d2daf-59d8-4193-acc7-02b97293eb2b
+
+## Quick explanation of how the bike works
+https://github.com/user-attachments/assets/564dc976-a3f2-43d4-baaa-4a28df0c77de
 
 [Project Drive Folder](https://drive.google.com/drive/folders/1dX5lAlIIB4DTDAcDznrTppuNJ5s5Nt8N?usp=sharing)
 
