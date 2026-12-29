@@ -38,7 +38,7 @@ Also thank you to the Watertown Hatch Makerspace for the free parts used in this
 https://github.com/user-attachments/assets/883d2daf-59d8-4193-acc7-02b97293eb2b
 
 ## Quick explanation of how the bike works
-https://github.com/user-attachments/assets/564dc976-a3f2-43d4-baaa-4a28df0c77de
+//https://github.com/user-attachments/assets/564dc976-a3f2-43d4-baaa-4a28df0c77de
 
 [Project Drive Folder](https://drive.google.com/drive/folders/1dX5lAlIIB4DTDAcDznrTppuNJ5s5Nt8N?usp=sharing)
 
