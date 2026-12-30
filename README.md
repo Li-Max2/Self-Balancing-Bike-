@@ -33,11 +33,11 @@ Also thank you to the Watertown Hatch Makerspace for the free parts used in this
 
 <img width="663" height="468" alt="image" src="https://github.com/user-attachments/assets/5b239078-1093-499a-bc1b-c7a09a87676a" />
 
-## Also can also resist some amount of external force!
-https://github.com/user-attachments/assets/77e22d9d-ff49-440d-8ffa-919ff604b87b
-
 ## Updated balance video - got it to balance with the back motor and battery attatched!
 https://github.com/user-attachments/assets/883d2daf-59d8-4193-acc7-02b97293eb2b
+
+## Also can also resist some amount of external force!
+https://github.com/user-attachments/assets/77e22d9d-ff49-440d-8ffa-919ff604b87b
 
 ## Quick explanation of how the bike works
 //https://github.com/user-attachments/assets/564dc976-a3f2-43d4-baaa-4a28df0c77de
